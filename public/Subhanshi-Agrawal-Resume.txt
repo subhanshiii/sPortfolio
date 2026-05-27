@@ -1,0 +1,18 @@
+Subhanshi Agrawal
+Full Stack Developer · UI/UX Designer · Creative Technologist
+
+Summary
+Design-led engineer focused on cinematic digital products, immersive interfaces, and scalable frontend systems.
+
+Core Strengths
+- Next.js, React, TypeScript, Node.js
+- Three.js, React Three Fiber, GSAP, Framer Motion
+- Product design systems, interaction design, storytelling interfaces
+
+Highlights
+- Ships premium portfolio, product, and marketing experiences with strong performance and accessibility foundations.
+- Bridges concept, visual direction, prototyping, and implementation.
+- Enjoys designing interfaces that feel both elegant and deeply usable.
+
+Contact
+hello@yourstudio.dev
